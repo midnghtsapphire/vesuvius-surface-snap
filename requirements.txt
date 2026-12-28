@@ -1,0 +1,6 @@
+numpy>=1.26
+scipy>=1.11
+tifffile>=2024.1
+zarr>=3.0
+numcodecs>=0.13
+matplotlib>=3.8
